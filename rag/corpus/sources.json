@@ -1,0 +1,76 @@
+{
+  "research_topic": "Evidence-grounded RAG for Transaction and Concurrency Explanations",
+  "external_corpus_policy": "PostgreSQL official documentation only for the first prototype",
+  "sources": [
+    {
+      "source_id": "pg-explicit-locking",
+      "kind": "postgresql_official",
+      "title": "PostgreSQL Explicit Locking",
+      "document_version": "19",
+      "url": "https://www.postgresql.org/docs/19/explicit-locking.html"
+    },
+    {
+      "source_id": "pg-transaction-iso",
+      "kind": "postgresql_official",
+      "title": "PostgreSQL Transaction Isolation",
+      "document_version": "19",
+      "url": "https://www.postgresql.org/docs/19/transaction-iso.html"
+    },
+    {
+      "source_id": "pg-mvcc",
+      "kind": "postgresql_official",
+      "title": "PostgreSQL Concurrency Control",
+      "document_version": "19",
+      "url": "https://www.postgresql.org/docs/19/mvcc.html"
+    },
+    {
+      "source_id": "pg-tutorial-transactions",
+      "kind": "postgresql_official",
+      "title": "PostgreSQL Tutorial: Transactions",
+      "document_version": "19",
+      "url": "https://www.postgresql.org/docs/19/tutorial-transactions.html"
+    },
+    {
+      "source_id": "repo-architecture",
+      "kind": "repository",
+      "title": "CoffeeVoucher Architecture",
+      "path": "docs/architecture.md"
+    },
+    {
+      "source_id": "repo-api",
+      "kind": "repository",
+      "title": "CoffeeVoucher API Reference",
+      "path": "docs/api.md"
+    },
+    {
+      "source_id": "repo-data-model",
+      "kind": "repository",
+      "title": "CoffeeVoucher Data Model",
+      "path": "docs/data-model.md"
+    },
+    {
+      "source_id": "repo-development",
+      "kind": "repository",
+      "title": "CoffeeVoucher Development and Testing",
+      "path": "docs/development.md"
+    },
+    {
+      "source_id": "repo-case-study",
+      "kind": "repository",
+      "title": "CoffeeVoucher Portfolio Case Study",
+      "path": "docs/portfolio-case-study.md"
+    },
+    {
+      "source_id": "repo-redemption-code",
+      "kind": "repository",
+      "title": "CoffeeVoucher Redemption Implementation",
+      "path": "backend/app/api.py"
+    },
+    {
+      "source_id": "repo-postgres-tests",
+      "kind": "repository",
+      "title": "CoffeeVoucher PostgreSQL Concurrency Tests",
+      "path": "backend/tests/test_redemption_postgres.py"
+    }
+  ]
+}

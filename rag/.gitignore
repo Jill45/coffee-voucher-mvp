@@ -1,0 +1,5 @@
+data/corpus.jsonl
+data/manifest.json
+data/raw/
+results/evaluation.generated.json
+__pycache__/

@@ -1,0 +1,24 @@
+{"id":"q01","category":"definition","answerability":"answerable","question":"What does PostgreSQL SELECT FOR UPDATE do to rows returned by a query?","gold_source_ids":["pg-explicit-locking"]}
+{"id":"q02","category":"definition","answerability":"answerable","question":"Which concurrent operations are blocked by a PostgreSQL FOR UPDATE row lock?","gold_source_ids":["pg-explicit-locking"]}
+{"id":"q03","category":"transaction","answerability":"answerable","question":"How long is a PostgreSQL row-level lock normally held?","gold_source_ids":["pg-explicit-locking"]}
+{"id":"q04","category":"definition","answerability":"answerable","question":"How is FOR SHARE different from FOR UPDATE in PostgreSQL?","gold_source_ids":["pg-explicit-locking"]}
+{"id":"q05","category":"isolation","answerability":"answerable","question":"What does READ COMMITTED mean for snapshots in PostgreSQL?","gold_source_ids":["pg-transaction-iso"]}
+{"id":"q06","category":"isolation","answerability":"answerable","question":"What is the snapshot behavior of a PostgreSQL REPEATABLE READ transaction?","gold_source_ids":["pg-transaction-iso"]}
+{"id":"q07","category":"isolation","answerability":"answerable","question":"What guarantee does PostgreSQL SERIALIZABLE isolation try to provide?","gold_source_ids":["pg-transaction-iso"]}
+{"id":"q08","category":"mvcc","answerability":"answerable","question":"What problem does PostgreSQL MVCC help concurrent readers and writers avoid?","gold_source_ids":["pg-mvcc"]}
+{"id":"q09","category":"transaction","answerability":"answerable","question":"What is the effect of COMMIT and ROLLBACK in a PostgreSQL transaction?","gold_source_ids":["pg-tutorial-transactions"]}
+{"id":"q10","category":"case-study","answerability":"answerable","question":"Why does CoffeeVoucher lock the Voucher row before recalculating redeemed cups?","gold_source_ids":["repo-architecture","repo-case-study","repo-redemption-code"]}
+{"id":"q11","category":"case-study","answerability":"answerable","question":"How is remaining_cups derived in CoffeeVoucher?","gold_source_ids":["repo-data-model","repo-case-study"]}
+{"id":"q12","category":"case-study","answerability":"answerable","question":"How does CoffeeVoucher prevent the same merchant idempotency key from creating duplicate redemptions?","gold_source_ids":["repo-api","repo-data-model","repo-case-study"]}
+{"id":"q13","category":"case-study","answerability":"answerable","question":"What happens when an active CoffeeVoucher is found to be expired during redemption?","gold_source_ids":["repo-api","repo-case-study"]}
+{"id":"q14","category":"testing","answerability":"answerable","question":"What can the SQLite API tests prove, and what can they not prove about PostgreSQL row locking?","gold_source_ids":["repo-development","repo-case-study"]}
+{"id":"q15","category":"testing","answerability":"answerable","question":"What scenario is covered by the CoffeeVoucher PostgreSQL concurrency test?","gold_source_ids":["repo-postgres-tests","repo-case-study"]}
+{"id":"q16","category":"migration","answerability":"answerable","question":"What is the verified scope of the CoffeeVoucher legacy Redemption idempotency-key backfill?","gold_source_ids":["repo-development","repo-case-study"]}
+{"id":"q17","category":"scope","answerability":"answerable","question":"Is authentication implemented in the current CoffeeVoucher API?","gold_source_ids":["repo-api","repo-architecture"]}
+{"id":"q18","category":"scope","answerability":"answerable","question":"Why does CoffeeVoucher avoid a materialized remaining_cups database column?","gold_source_ids":["repo-data-model","repo-case-study"]}
+{"id":"q19","category":"operations","answerability":"answerable","question":"Which CoffeeVoucher database may be reset by the PostgreSQL test fixture?","gold_source_ids":["repo-development"]}
+{"id":"q20","category":"out-of-corpus","answerability":"unanswerable","question":"What production throughput can CoffeeVoucher sustain at one thousand concurrent users?","gold_source_ids":[]}
+{"id":"q21","category":"out-of-corpus","answerability":"unanswerable","question":"Which authentication provider should CoffeeVoucher use in production?","gold_source_ids":[]}
+{"id":"q22","category":"out-of-corpus","answerability":"unanswerable","question":"What is the exact cloud infrastructure cost of deploying CoffeeVoucher for a year?","gold_source_ids":[]}
+{"id":"q23","category":"multi-evidence","answerability":"answerable","question":"How do transaction boundaries, row locking, and the unique idempotency constraint work together in CoffeeVoucher redemption?","gold_source_ids":["repo-architecture","repo-api","repo-case-study","repo-redemption-code"]}
+{"id":"q24","category":"boundary","answerability":"answerable","question":"What claims about production deployment should not be inferred from the current CoffeeVoucher tests?","gold_source_ids":["repo-case-study","repo-development"]}
